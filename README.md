@@ -66,3 +66,13 @@ Include:
 - https://github.com/logpai/loghub
 - https://hadoop.apache.org/
 - https://scikit-learn.org/
+
+## Reproducing the experiment
+
+Start with the linked HDFS dataset and use the same labeled log sample for feature extraction and evaluation. Run `mapper.py` to extract time-window and event keys, sort the mapper output by key, and run `reducer.py` to aggregate frequencies. Use the feature conversion stage to build a window-level feature table, then use the Random Forest script to train and evaluate the classifier.
+
+The reported results came from a Hadoop Streaming-style workflow simulated in Colab. Record the dataset version, window size, and train/test split when comparing a new run with the reported metrics.
+
+## License
+
+[MIT](LICENSE)
