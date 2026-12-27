@@ -69,20 +69,6 @@ flowchart TB
 | Visualization | Matplotlib |
 | Experiment environment | Google Colab |
 
-## Repository Structure
-
-```text
-.
-├── mapper.py             # Extract window/event keys
-├── reducer.py            # Aggregate event frequencies
-├── feature_converter     # Convert counts to feature matrix
-├── ML(random_forest).py  # Label, train and evaluate
-├── Shell command         # Original Colab pipeline command
-├── docs/
-│   └── technical-design.md
-├── README.md
-└── LICENSE
-```
 
 ## Dataset and Processing Workflow
 
@@ -141,14 +127,7 @@ Before interpreting the results, verify that the mapper's LineId-based windows m
 
 See [Technical Design](docs/technical-design.md) for the data contracts, labeling equations, evaluation methodology and validation limitations.
 
-## Known Limitations
 
-- Local streaming simulation; distributed scalability has not been measured.
-- Heuristic labels and full-dataset rarity statistics introduce circularity and potential evaluation leakage.
-- Window identifiers can differ between feature extraction and label generation.
-- Reducer retains all key counts in memory.
-- Dataset and pinned dependency versions are not included.
-- Random Forest has no fixed model seed; exact metrics may vary.
 
 ## References
 
