@@ -63,14 +63,4 @@ The mapper uses LineId while labeling uses zero-based row position. For one-base
 
 The labels are derived from the same event data used to construct features. Global rarity, normalization and quantile statistics also use test records. Consequently the reported metrics describe agreement with the heuristic and may overestimate generalization. For a stronger experiment, use independent anomaly labels, split before fitting preprocessing statistics, and evaluate on separate log sessions or time periods.
 
-## Validation checklist
 
-- Confirm the input sample and required CSV columns.
-- Verify window alignment and merged row counts.
-- Check that aggregated counts equal the number of successfully parsed logs.
-- Record class distribution before and after training resampling.
-- Fix the forest seed and dependency versions for reproducibility.
-- Report confusion matrix, precision, recall and F1 on untouched test data.
-- Benchmark distributed execution separately if deploying to Hadoop.
-
-No new training run or distributed benchmark was performed for this documentation revision. The original source files are unchanged.
